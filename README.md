@@ -1,16 +1,16 @@
-## Hi there 👋
+**Marc Jichi** — Abu Dhabi
 
-<!--
-**MJAI42/MJAI42** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data and AI deployments at Exquitech across UAE and KSA — engagement scoping,
+data governance (DAMA-DMBOK, NDMO), Microsoft Fabric and Purview.
 
-Here are some ideas to get you started:
+Acquired and scaled Interlight (Abu Dhabi engineering services firm) for thirteen years,
+2012–2025. Four-year Odoo ERP deployment across the business.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Earlier: portfolio management at Liechtensteinische Landesbank and BNP Paribas —
+financial products through the 2008 crisis.
+
+BSc Applied Mathematics & Engineering, Queen's University (Canada).
+Executive MBA, IE Business School (Madrid).
+
+Currently building [auh-realty-ontology] — heterogeneous public data ingestion,
+ontology design, anomaly detection.
